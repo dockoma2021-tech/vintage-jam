@@ -1,6 +1,6 @@
 window.VINTAGE_JAM_DATA = {
   "version": "3.3.0",
-  "generatedAt": "2026-11-26T15:12:17.030Z",
+  "generatedAt": "2026-11-26T15:12:24.235Z",
   "site": {
     "name": "Vintage Jam",
     "defaultLanguage": "uk"
@@ -2016,8 +2016,8 @@ window.VINTAGE_JAM_DATA = {
         "en": "A handcrafted knife made by an Odesa craftsman in the traditional Yakut style. The asymmetrical steel blade features a distinctive textured fuller on one side. Polished surfaces contrast with the dark textured metal finish. The oval wooden handle incorporates a green decorative insert and metal spacers. The gold-toned bolster features a stippled decorative pattern. The knife is accompanied by a brown leather sheath with stitched edges and a leather cord."
       },
       "price": {
-        "type": "request",
-        "value": null,
+        "type": "fixed",
+        "value": 7360,
         "currency": "UAH"
       },
       "media": {
@@ -2067,10 +2067,6 @@ window.VINTAGE_JAM_DATA = {
           "uk": "Шкіра",
           "en": "Leather"
         },
-        "brand": {
-          "uk": "Одеський майстер, ручна робота",
-          "en": "Odesa craftsman, handcrafted"
-        },
         "model": {
           "uk": "Якут",
           "en": "Yakut-style"
@@ -2082,6 +2078,10 @@ window.VINTAGE_JAM_DATA = {
         "dimensions": {
           "uk": "Загальна довжина — близько 280 мм; клинок — 140–145 мм; товщина обуха — 4,01 мм",
           "en": "Overall length: approximately 280 mm; blade: 140–145 mm; spine thickness: 4.01 mm"
+        },
+        "brand": {
+          "uk": "Одеський майстер, ручна робота",
+          "en": "Odesa craftsman, handcrafted"
         }
       },
       "story": {
