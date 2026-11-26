@@ -1,6 +1,6 @@
 window.VINTAGE_JAM_DATA = {
   "version": "3.3.0",
-  "generatedAt": "2026-11-14T19:45:48.939Z",
+  "generatedAt": "2026-11-26T15:12:17.030Z",
   "site": {
     "name": "Vintage Jam",
     "defaultLanguage": "uk"
@@ -1994,6 +1994,99 @@ window.VINTAGE_JAM_DATA = {
       "story": {
         "uk": "Ніж виготовлений майстром з Одеси, Україна. Інших підтверджених відомостей про історію предмета немає.",
         "en": "The knife was made by a craftsman from Odesa, Ukraine. No other verified information about the item’s history is available."
+      },
+      "documents": []
+    },
+    {
+      "id": "vj-000030",
+      "publication_status": "published",
+      "sale_status": "available",
+      "date_added": "2026-11-26",
+      "category": "knives",
+      "title": {
+        "uk": "Якутський ніж ручної роботи одеського майстра зі шкіряними піхвами",
+        "en": "Handcrafted Yakut-Style Knife by an Odesa Craftsman with Leather Sheath"
+      },
+      "short_description": {
+        "uk": "Якутський ніж ручної роботи, виготовлений одеським майстром. Сталевий клинок із фактурним долом, комбіноване дерев’яне руків’я та шкіряні піхви.",
+        "en": "Handcrafted Yakut-style knife made by an Odesa craftsman, featuring a textured fuller, a decorative wooden handle and a leather sheath."
+      },
+      "description": {
+        "uk": "Ніж ручної роботи одеського майстра, виконаний у традиційній якутській стилістиці. Асиметричний сталевий клинок має односторонній фактурний дол. Шліфовані поверхні контрастують із темною фактурою металу. Дерев’яне руків’я овального перерізу доповнене зеленою декоративною вставкою та металевими проставками. Больстер золотистого відтінку оздоблений точковим орнаментом. У комплекті коричневі шкіряні піхви з контурною прошивкою та шкіряним шнуром.",
+        "en": "A handcrafted knife made by an Odesa craftsman in the traditional Yakut style. The asymmetrical steel blade features a distinctive textured fuller on one side. Polished surfaces contrast with the dark textured metal finish. The oval wooden handle incorporates a green decorative insert and metal spacers. The gold-toned bolster features a stippled decorative pattern. The knife is accompanied by a brown leather sheath with stitched edges and a leather cord."
+      },
+      "price": {
+        "type": "request",
+        "value": null,
+        "currency": "UAH"
+      },
+      "media": {
+        "images": [
+          "images/products/vj-000030/01.webp",
+          "images/products/vj-000030/02.webp",
+          "images/products/vj-000030/03.webp",
+          "images/products/vj-000030/04.webp",
+          "images/products/vj-000030/05.webp",
+          "images/products/vj-000030/06.webp",
+          "images/products/vj-000030/07.webp",
+          "images/products/vj-000030/08.webp"
+        ],
+        "youtube": "",
+        "shorts": ""
+      },
+      "attributes": {
+        "type": {
+          "uk": "Якутський ніж",
+          "en": "Yakut-style knife"
+        },
+        "production": {
+          "uk": "Ручна робота",
+          "en": "Handcrafted"
+        },
+        "maker": {
+          "uk": "Одеський майстер",
+          "en": "Odesa craftsman"
+        },
+        "country": {
+          "uk": "Україна, Одеса",
+          "en": "Ukraine, Odesa"
+        },
+        "overall_length_mm": 280,
+        "blade_length_mm": "140–145",
+        "spine_thickness_mm": 4.01,
+        "weight_g": 220,
+        "blade_material": {
+          "uk": "Сталь",
+          "en": "Steel"
+        },
+        "handle": {
+          "uk": "Деревина з декоративними вставками",
+          "en": "Wood with decorative inserts"
+        },
+        "sheath": {
+          "uk": "Шкіра",
+          "en": "Leather"
+        },
+        "brand": {
+          "uk": "Одеський майстер, ручна робота",
+          "en": "Odesa craftsman, handcrafted"
+        },
+        "model": {
+          "uk": "Якут",
+          "en": "Yakut-style"
+        },
+        "material": {
+          "uk": "Сталь, деревина, металеві вставки, шкіра",
+          "en": "Steel, wood, metal inserts, leather"
+        },
+        "dimensions": {
+          "uk": "Загальна довжина — близько 280 мм; клинок — 140–145 мм; товщина обуха — 4,01 мм",
+          "en": "Overall length: approximately 280 mm; blade: 140–145 mm; spine thickness: 4.01 mm"
+        }
+      },
+      "story": {
+        "uk": "Якутський ніж — традиційний інструмент народу саха, характерною особливістю якого є асиметрична геометрія клинка та односторонній дол.\n\nЦей ніж виготовлений вручну одеським майстром із збереженням характерних рис традиційної якутської форми. Індивідуальності виробу надають декоративне оформлення руків'я, поєднання деревини й металу, фактурний дол та оздоблений больстер.\n\nПредмет демонструє сучасну інтерпретацію традиційного ножового ремесла в роботі українського майстра.",
+        "en": "The Yakut knife is a traditional tool of the Sakha people, distinguished by its asymmetrical blade geometry and single-sided fuller.\n\nThis example was handcrafted by an Odesa craftsman, preserving the recognizable features of traditional Yakut design while incorporating individual decorative elements.\n\nThe wooden handle, metal accents, textured fuller and decorated bolster reflect a contemporary interpretation of traditional knife craftsmanship by a Ukrainian artisan."
       },
       "documents": []
     }
